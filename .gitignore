@@ -1,0 +1,69 @@
+# Carpetas de compilación
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Archivos de Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sdf
+*.opensdf
+*.cachefile
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+*.bak
+*.old
+*.swp
+
+# Archivos de compilación
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.pch
+*.idb
+*.ipch
+
+# Archivos de cobertura y pruebas
+[Tt]est[Rr]esult*/
+*.coverage
+*.coveragexml
+
+# NuGet
+packages/
+*.nupkg
+
+# Configuración local
+*.local.config
+*.local.json
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Copias de seguridad
+*.bak
+*.backup
+*.old
+
+# Archivos de base de datos locales
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# Configuración de editores
+.idea/
+.vscode/
+*.code-workspace
